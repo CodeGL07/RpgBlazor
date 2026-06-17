@@ -1,0 +1,8 @@
+D:\ARQ.LESSONS GL\RpgBlazor\obj\Debug\net10.0\EmbeddedAttribute.cs
+D:\ARQ.LESSONS GL\RpgBlazor\obj\Debug\net10.0\ValidatableTypeAttribute.cs
+D:\ARQ.LESSONS GL\RpgBlazor\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\ARQ.LESSONS GL\RpgBlazor\obj\Debug\net10.0\RpgBlazor.GeneratedMSBuildEditorConfig.editorconfig
+D:\ARQ.LESSONS GL\RpgBlazor\obj\Debug\net10.0\RpgBlazor.AssemblyInfoInputs.cache
+D:\ARQ.LESSONS GL\RpgBlazor\obj\Debug\net10.0\RpgBlazor.AssemblyInfo.cs
+D:\ARQ.LESSONS GL\RpgBlazor\obj\Debug\net10.0\RpgBlazor.csproj.CoreCompileInputs.cache
+D:\ARQ.LESSONS GL\RpgBlazor\obj\Debug\net10.0\RpgBlazor.MvcApplicationPartsAssemblyInfo.cache
