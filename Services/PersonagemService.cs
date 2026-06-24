@@ -15,10 +15,9 @@ namespace RpgBlazor.Services
         public PersonagemService(HttpClient http)
         {
             _http = http;
-        }
-    }
+        } // Chave do construtor mantida aqui
 
-    public async Task<List<PersonagemViewModel>> GetAllAsync(string token)
+        public async Task<List<PersonagemViewModel>> GetAllAsync(string token)
         {
             _http.DefaultRequestHeaders.Authorization =
                     new AuthenticationHeaderValue("Bearer", token);
@@ -39,7 +38,7 @@ namespace RpgBlazor.Services
             }
         }
 
-    public async Task<PersonagemViewModel> InsertAsync(string token, PersonagemViewModel personagem)
+        public async Task<PersonagemViewModel> InsertAsync(string token, PersonagemViewModel personagem)
         {
             _http.DefaultRequestHeaders.Authorization =
                     new AuthenticationHeaderValue("Bearer", token);
@@ -61,11 +60,11 @@ namespace RpgBlazor.Services
             }
         }
 
-    public async Task<PersonagemViewModel> GetByIdAsync(string token, int id)
+        public async Task<PersonagemViewModel> GetByIdAsync(string token, int id)
         {
-            _http.DefaultRequestHeaders.Authorization = 
+            _http.DefaultRequestHeaders.Authorization =
                     new AuthenticationHeaderValue("Bearer", token);
-            
+
             var response = await _http.GetAsync($"personagens/{id}");
             var responseContent = await response.Content.ReadAsStringAsync();
             PersonagemViewModel personagem = new PersonagemViewModel();
@@ -120,4 +119,5 @@ namespace RpgBlazor.Services
                 throw new Exception(responseContent);
             }
         }
+    }
 }

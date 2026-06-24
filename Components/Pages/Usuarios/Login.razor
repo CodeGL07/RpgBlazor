@@ -15,6 +15,26 @@ else if (!string.IsNullOrEmpty(mensagemErro))
 {
     <div class="alert alert-danger">@mensagemErro</div>
 }
+
+<EditForm Model="@usuario" OnValidSubmit="@AutenticarUsuario" FormName="usuario">
+    <DataAnnotationsValidator />
+    <ValidationSummary />
+    <div class="mb-3">
+        <label>Usuário:</label>
+        <InputText @bind-Value="usuario.Username" class="form-control"/>
+    </div>
+    <div class="mb-3">
+        <label>Senha:</label>
+        <InputText @bind-Value="usuario.PasswordString" type="password" class="form-control"/>
+    </div>
+    <button type="submit" class="btn btn-success">
+        Entrar
+    </button>
+    <a href="usuarios/registrar" class="btn btn-link">
+        Não tem conta? Registrar
+    </a>
+</EditForm>
+
 @code
 {
     private UsuarioViewModel usuario = new();
@@ -39,22 +59,3 @@ else if (!string.IsNullOrEmpty(mensagemErro))
         }
     }
 }
-
-
-<EditForm Model="@usuario" OnInvalidSubmit="@AutenticarUsuario" FormName="usuario">
-    <DataAnnotationValidator />
-    <ValidationSummary />
-    <div class="mb-3">
-        <label>Usuário:</label>
-        <InputText @bind-Value="usuario.Username" class="form-control" />
-    </div>
-    <div class="mb-3">
-        <label>Senha:</label>
-        <InputText @bind-Value="usuario.PasswordString" type="password" class="form-control" />
-    </div>
-    <button type="submit" class="btn btn-success">
-        Entrar
-    </button>
-    <a href="usuarios/registrar" class="btn btn-link">
-        Não tem conta? Registrar</a>
-</EditForm>
